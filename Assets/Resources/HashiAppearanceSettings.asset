@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2ca2965fd97b54bfa8a3a630a498c3d5, type: 3}
+  m_Name: HashiAppearanceSettings
+  m_EditorClassIdentifier: 
+  nodeSprites:
+  - {fileID: 21300000, guid: 0e2d9f82102904ddeb868d9362a6dc09, type: 3}
+  - {fileID: 21300000, guid: aaea8455c29074df7a0f2d2daec6f9a9, type: 3}
+  - {fileID: 21300000, guid: ef7f2c8ea2875433a8743ab59ed1655a, type: 3}
+  - {fileID: 21300000, guid: 784b982ed37fe4269a81154e5311ebe9, type: 3}
+  - {fileID: 21300000, guid: 5bd6aca0959bf418d977ddb285f88f7e, type: 3}
+  - {fileID: 21300000, guid: 8418ee1eba3c04f59a9b779a2b561105, type: 3}
+  - {fileID: 21300000, guid: 44c4e0edebbc84f0ebff2ad2dfd354a4, type: 3}
+  - {fileID: 21300000, guid: 58a8c396efa5343d9b7f6bac2ba8d155, type: 3}
+  - {fileID: 21300000, guid: 724f4ff8b440243a6a49ab9e74a6eb6f, type: 3}
+  - {fileID: 21300000, guid: 560f4ffbbd17d43e582e2338b848763b, type: 3}
+  bridgeColors:
+  - {r: 1, g: 1, b: 1, a: 1}
+  - {r: 0.35, g: 0.9, b: 1, a: 1}
+  - {r: 1, g: 0.88, b: 0.2, a: 1}
+  - {r: 0.85, g: 0.55, b: 1, a: 1}
+  - {r: 0, g: 0.013520718, b: 1, a: 1}
+  - {r: 1, g: 0.7, b: 0.32, a: 1}
+  - {r: 0.45, g: 1, b: 0.65, a: 1}
+  bridgeWidths:
+  - 2
+  - 4
+  - 6
